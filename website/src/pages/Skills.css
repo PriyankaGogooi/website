@@ -1,0 +1,62 @@
+.skills-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.skillcard {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-left: 3px solid #4caf50;
+  padding-left: 20px;
+  margin-bottom: 40px;
+}
+
+.timeline-item {
+  background: #e8f5e9;
+  padding: 10px 15px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  background: #4caf50;
+  border-radius: 50%;
+  position: absolute;
+  left: -26px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.dataapi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.idapi {
+  background: #f0f0f0;
+  padding: 15px;
+  border-radius: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.idapi:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.uapi {
+  margin-bottom: 20px;
+  text-align: center;
+}
