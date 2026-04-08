@@ -27,6 +27,11 @@ export default function Skills() {
   return (
     <div className="skills-container">
       <h1>Skills</h1>
+      <p>C++</p>
+      <p>Python</p>
+      <p>Java</p>
+      <p>Javascript</p>
+      <p>React</p>
       <div className="skillcard">
         {skills.map((s, idx) => (
           <div key={idx} className="timeline-item">{s}</div>
